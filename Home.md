@@ -13,6 +13,9 @@
 * Centralize logging
 
 ## Step to run services in workshop
-* [Account service :: port=6767](Account-service)
-* Image service
-* [Data service :: port=8787](Data-service)
+* REST API (synchronous)
+  * [Account service :: port=6767](Account-service)
+  * Image service
+  * [Data service :: port=8787](Data-service)
+* Messaging (asynchronous)
+  * Report service

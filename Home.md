@@ -13,4 +13,4 @@
 * Centralize logging
 
 ## Step to run services in workshop
-* Account service
+* [Account-service](../Account-service)

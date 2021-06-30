@@ -13,4 +13,6 @@
 * Centralize logging
 
 ## Step to run services in workshop
-* [Account-service](Account-service)
+* [Account service :: port=6767](Account-service)
+* Image service
+* [Data service :: port=8787](Data-service)
